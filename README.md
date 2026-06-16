@@ -1,6 +1,9 @@
-# Apex Digital — Premium Company Profile Website
+# KMR Digital — Premium Company Profile Website
 
 A production-ready, enterprise-grade **Company Profile Website** built with Next.js 15, TypeScript, Tailwind CSS v4, Framer Motion, and Shadcn UI. Designed for construction companies, logistics firms, manufacturers, digital agencies, and local businesses that need a modern, premium web presence.
+
+**Live Site:** [kmrdigital.kazimamun.net](https://kmrdigital.kazimamun.net)
+**Mother Website:** [kazimamun.net](https://kazimamun.net)
 
 ---
 
@@ -89,7 +92,7 @@ This is a **complete corporate website + admin dashboard** that lets a business:
 The **Contact form** with Zod validation ensures clean lead data. Every submission flows directly into the **Lead Management dashboard** where you can track, qualify, and convert prospects. Status tracking (New → Contacted → Qualified → Proposal → Negotiation → Closed Won/Lost) gives full pipeline visibility.
 
 ### 2. Showcase Expertise & Build Trust
-**12 detailed case studies** prove your capabilities with real client work. Each project shows the challenge, your solution, and **quantifiable results** (e.g., "35% reduction in traffic congestion"). Client testimonials and a 500+ projects counter add social proof.
+**12 detailed case studies** prove your capabilities with real client work. Each project shows the challenge, your solution, and **quantifiable results**. Client testimonials and project counters add social proof.
 
 ### 3. Attract Top Talent
 The **Careers page** with expandable job listings lets you post open positions. Each listing shows requirements, benefits, and department — helping candidates self-qualify before applying.
@@ -98,7 +101,7 @@ The **Careers page** with expandable job listings lets you post open positions. 
 Built-in **JSON-LD Schema**, Open Graph tags, Twitter Cards, sitemap, and robots.txt give search engines everything they need to index and rank your content. The blog section lets you publish regular content to drive organic traffic.
 
 ### 5. Save Development Costs
-This is a **production-ready codebase** — not a template. You get premium design, animations, dark mode, responsive layouts, forms, admin dashboard, and SEO out of the box. No need to hire a design agency or build from scratch.
+This is a **production-ready codebase** — not a template. You get premium design, animations, dark mode, responsive layouts, forms, admin dashboard, and SEO out of the box.
 
 ### 6. Easy to Customize
 All content lives in **`src/data/` files** — edit service descriptions, project details, team bios, and FAQ answers without touching component code. The mock data layer is designed to be swapped with a real API in minutes.
@@ -127,44 +130,6 @@ All content lives in **`src/data/` files** — edit service descriptions, projec
 
 ---
 
-## 📁 Project Structure
-
-```
-src/
-├── app/                        # Next.js App Router pages
-│   ├── layout.tsx              # Root layout: Navbar, Footer, fonts, JSON-LD
-│   ├── globals.css             # CSS variables, Tailwind v4 config, utilities
-│   ├── page.tsx                # Homepage (composes 11 sections)
-│   ├── not-found.tsx           # Custom 404 page
-│   ├── sitemap.ts              # Auto-generated sitemap
-│   ├── robots.ts               # Robots.txt config
-│   ├── about/
-│   ├── services/
-│   │   └── [slug]/             # Dynamic service detail
-│   ├── projects/
-│   │   └── [slug]/             # Dynamic project detail
-│   ├── blog/
-│   │   └── [slug]/             # Dynamic blog post
-│   ├── careers/
-│   ├── contact/
-│   └── dashboard/
-│       ├── page.tsx            # Overview with metrics + management tables
-│       └── leads/
-│           └── page.tsx        # Full lead management pipeline
-├── components/
-│   ├── Navbar.tsx              # Sticky nav with dropdowns, mobile menu, theme toggle
-│   ├── Footer.tsx              # Newsletter signup, link columns, contact info
-│   ├── ThemeProvider.tsx       # next-themes wrapper
-│   ├── ThemeToggle.tsx         # Animated Sun/Moon toggle with ARIA
-│   ├── sections/               # Homepage section components (Hero, Stats, Services, etc.)
-│   └── ui/                     # Reusable UI primitives (Button, Card, Badge, Input, etc.)
-├── data/                       # Mock data files (services, projects, blog, leads, misc)
-├── lib/                        # Utilities (cn helper, animation variants)
-└── types/                      # TypeScript interfaces
-```
-
----
-
 ## 🚦 Getting Started
 
 ```bash
@@ -190,14 +155,7 @@ Open [http://localhost:3000](http://localhost:3000) to view the site.
 
 ## 🌐 Deployment
 
-Deploy to any Next.js-compatible platform:
-
-| Platform | How |
-|----------|-----|
-| **Vercel** | `vercel` (recommended) |
-| **Netlify** | Connect Git repo, set build command to `npm run build` |
-| **AWS Amplify** | Point to repo, framework preset: Next.js |
-| **Docker** | Use official Next.js Docker image |
+Deploy to any Next.js-compatible platform — **Vercel is recommended** (zero-config, free SSL, global CDN).
 
 ---
 

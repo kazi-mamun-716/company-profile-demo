@@ -27,6 +27,11 @@ const footerLinks = {
   ],
 };
 
+const motherSite = {
+  href: "https://kazimamun.net",
+  label: "Mother Website"
+};
+
 export default function Footer() {
   return (
     <footer className="relative bg-gradient-to-b from-background to-muted/50 border-t border-border">
@@ -37,16 +42,31 @@ export default function Footer() {
       </div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-8">
+        {/* Mother Site Banner */}
+        <div className="mb-10 p-4 rounded-2xl bg-gradient-to-r from-primary/5 to-purple-500/5 border border-primary/20 text-center">
+          <a
+            href={motherSite.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors group"
+          >
+            <span className="font-medium">Mother Website:</span>
+            <span className="font-semibold underline underline-offset-4 decoration-primary/30 group-hover:decoration-primary">
+              kazimamun.net
+            </span>
+            <ArrowUpRight className="h-3 w-3" />
+          </a>
+        </div>
         {/* Top section */}
         <div className="grid grid-cols-1 lg:grid-cols-6 gap-12 lg:gap-8 pb-16 border-b border-border">
           {/* Brand Column */}
           <div className="lg:col-span-2 space-y-6">
             <Link href="/" className="flex items-center gap-3 group">
               <div className="h-12 w-12 rounded-2xl bg-gradient-to-br from-primary to-primary/60 flex items-center justify-center shadow-lg shadow-primary/25">
-                <span className="text-white font-bold text-xl">A</span>
+                <span className="text-white font-bold text-xl">K</span>
               </div>
               <div>
-                <span className="text-xl font-bold tracking-tight">Apex</span>
+                <span className="text-xl font-bold tracking-tight">KMR</span>
                 <span className="text-xl font-light text-muted-foreground">Digital</span>
               </div>
             </Link>
@@ -54,23 +74,23 @@ export default function Footer() {
               We empower businesses with cutting-edge technology solutions that drive growth, efficiency, and innovation.
             </p>
             <div className="space-y-3">
-              <a href="mailto:hello@apexdigital.com" className="flex items-center gap-3 text-sm text-muted-foreground hover:text-foreground transition-colors group">
+              <a href="mailto:kazimamun716@gmail.com" className="flex items-center gap-3 text-sm text-muted-foreground hover:text-foreground transition-colors group">
                 <div className="h-8 w-8 rounded-lg bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
                   <Mail className="h-4 w-4 text-primary" />
                 </div>
-                hello@apexdigital.com
+                kazimamun716@gmail.com
               </a>
-              <a href="tel:+1234567890" className="flex items-center gap-3 text-sm text-muted-foreground hover:text-foreground transition-colors group">
+              <a href="tel:+8801775299499" className="flex items-center gap-3 text-sm text-muted-foreground hover:text-foreground transition-colors group">
                 <div className="h-8 w-8 rounded-lg bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
                   <Phone className="h-4 w-4 text-primary" />
                 </div>
-                +1 (234) 567-890
+                +8801775299499
               </a>
               <div className="flex items-center gap-3 text-sm text-muted-foreground">
                 <div className="h-8 w-8 rounded-lg bg-primary/10 flex items-center justify-center">
                   <MapPin className="h-4 w-4 text-primary" />
                 </div>
-                San Francisco, CA 94105
+                Narayanganj & Ashuganj, Bangladesh
               </div>
             </div>
           </div>
@@ -136,7 +156,7 @@ export default function Footer() {
         {/* Bottom section */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Apex Digital. All rights reserved.
+            © {new Date().getFullYear()} KMR Digital. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             {footerLinks.support.map((link) => (

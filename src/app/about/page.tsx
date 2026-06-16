@@ -41,7 +41,7 @@ export default function AboutPage() {
               </span>
             </h1>
             <p className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-              Founded in 2010, Apex Digital has grown from a small startup to a leading technology consulting firm with 200+ experts serving clients across 50+ countries.
+              Founded in 2010, KMR Digital has grown from a small startup to a leading technology consulting firm with 200+ experts serving clients across 50+ countries.
             </p>
           </motion.div>
         </div>
@@ -78,7 +78,7 @@ export default function AboutPage() {
               </h2>
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  Apex Digital was born in a small San Francisco office with a big dream: to help businesses harness the power of technology to achieve extraordinary things. What started as a two-person consultancy has grown into a global technology partner with 200+ experts.
+                  KMR Digital was born with a big dream: to help businesses in Bangladesh and beyond harness the power of technology to achieve extraordinary things. What started as a two-person consultancy has grown into a global technology partner with 200+ experts.
                 </p>
                 <p>
                   Over the past 15 years, we&apos;ve had the privilege of working with startups, Fortune 500 companies, and government organizations across 50+ countries. Our team has delivered 500+ projects spanning digital transformation, software development, cloud solutions, and more.

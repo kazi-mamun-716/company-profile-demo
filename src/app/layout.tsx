@@ -18,24 +18,24 @@ const interTight = Inter_Tight({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://apexdigital.com"),
+  metadataBase: new URL("https://kmrdigital.kazimamun.net"),
   title: {
-    default: "Apex Digital - Transform Your Business Vision Into Reality",
-    template: "%s | Apex Digital"
+    default: "KMR Digital - Transform Your Business Vision Into Reality",
+    template: "%s | KMR Digital"
   },
   description: "We partner with forward-thinking businesses to design and deliver cutting-edge digital solutions that drive growth, efficiency, and lasting impact.",
   keywords: ["digital transformation", "software development", "cloud solutions", "cybersecurity", "data analytics", "UI/UX design", "IT consulting"],
   openGraph: {
     type: "website",
     locale: "en_US",
-    siteName: "Apex Digital",
-    title: "Apex Digital - Transform Your Business Vision Into Reality",
+    siteName: "KMR Digital",
+    title: "KMR Digital - Transform Your Business Vision Into Reality",
     description: "We partner with forward-thinking businesses to design and deliver cutting-edge digital solutions that drive growth, efficiency, and lasting impact.",
     images: [{ url: "/og-image.png", width: 1200, height: 630 }]
   },
   twitter: {
     card: "summary_large_image",
-    title: "Apex Digital - Transform Your Business Vision Into Reality",
+    title: "KMR Digital - Transform Your Business Vision Into Reality",
     description: "We partner with forward-thinking businesses to design and deliver cutting-edge digital solutions that drive growth, efficiency, and lasting impact.",
   },
   robots: {
@@ -62,25 +62,25 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              name: "Apex Digital",
-              url: "https://apexdigital.com",
-              logo: "https://apexdigital.com/logo.png",
+              name: "KMR Digital",
+              url: "https://kmrdigital.kazimamun.net",
+              logo: "https://kmrdigital.kazimamun.net/logo.png",
               description: "We partner with forward-thinking businesses to design and deliver cutting-edge digital solutions that drive growth, efficiency, and lasting impact.",
               address: {
                 "@type": "PostalAddress",
-                addressLocality: "San Francisco",
-                addressRegion: "CA",
-                postalCode: "94105",
-                addressCountry: "US"
+                addressLocality: "Narayanganj & Ashuganj",
+                addressRegion: "Dhaka",
+                postalCode: "1400",
+                addressCountry: "BD"
               },
               contactPoint: {
                 "@type": "ContactPoint",
-                telephone: "+1-234-567-890",
+                telephone: "+8801775299499",
                 contactType: "sales"
               },
               sameAs: [
-                "https://linkedin.com/company/apexdigital",
-                "https://twitter.com/apexdigital"
+                "https://linkedin.com/company/kmrdigital",
+                "https://twitter.com/kmrdigital"
               ]
             })
           }}

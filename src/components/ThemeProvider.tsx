@@ -10,7 +10,7 @@ export default function ThemeProvider({ children }: { children: ReactNode }) {
       defaultTheme="system"
       enableSystem
       disableTransitionOnChange={false}
-      storageKey="apex-digital-theme"
+      storageKey="kmr-digital-theme"
     >
       {children}
     </NextThemesProvider>

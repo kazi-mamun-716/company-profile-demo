@@ -275,7 +275,7 @@ export const careers: Career[] = [
     id: "1",
     title: "Senior Software Engineer",
     department: "Engineering",
-    location: "San Francisco, CA",
+    location: "Dhaka, Bangladesh",
     type: "Full-time",
     description: "We're looking for a senior software engineer to join our growing team. You'll work on challenging projects using modern technologies and help architect scalable solutions for our clients.",
     requirements: [
@@ -297,7 +297,7 @@ export const careers: Career[] = [
     id: "2",
     title: "UX/UI Designer",
     department: "Design",
-    location: "New York, NY",
+    location: "Narayanganj, Bangladesh",
     type: "Full-time",
     description: "Join our design team to create beautiful, intuitive digital experiences. You'll work closely with clients and developers to bring innovative products to life.",
     requirements: [
@@ -341,7 +341,7 @@ export const careers: Career[] = [
     id: "4",
     title: "Data Scientist",
     department: "Data & Analytics",
-    location: "San Francisco, CA",
+    location: "Dhaka, Bangladesh",
     type: "Full-time",
     description: "Join our data team to build machine learning models and analytics solutions that drive business value for our clients across various industries.",
     requirements: [
@@ -363,7 +363,7 @@ export const careers: Career[] = [
     id: "5",
     title: "Cybersecurity Analyst",
     department: "Security",
-    location: "Austin, TX",
+    location: "Ashuganj, Bangladesh",
     type: "Full-time",
     description: "Protect our clients' digital assets as a cybersecurity analyst. You'll perform security assessments, implement security measures, and respond to incidents.",
     requirements: [
@@ -385,7 +385,7 @@ export const careers: Career[] = [
     id: "6",
     title: "Project Manager",
     department: "Operations",
-    location: "Chicago, IL",
+    location: "Dhaka, Bangladesh",
     type: "Full-time",
     description: "Lead complex technology projects from inception to delivery. You'll coordinate cross-functional teams and ensure projects are delivered on time and within budget.",
     requirements: [

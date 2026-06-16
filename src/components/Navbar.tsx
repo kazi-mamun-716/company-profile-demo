@@ -64,10 +64,10 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 group">
             <div className="h-10 w-10 rounded-xl bg-gradient-to-br from-primary to-primary/60 flex items-center justify-center shadow-lg shadow-primary/25 group-hover:shadow-primary/40 transition-all duration-300">
-              <span className="text-white font-bold text-lg">A</span>
+              <span className="text-white font-bold text-lg">K</span>
             </div>
             <div className="hidden sm:block">
-              <span className="text-xl font-bold tracking-tight">Apex</span>
+              <span className="text-xl font-bold tracking-tight">KMR</span>
               <span className="text-xl font-light text-muted-foreground">Digital</span>
             </div>
           </Link>

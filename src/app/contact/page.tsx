@@ -24,10 +24,10 @@ const contactSchema = z.object({
 type ContactFormData = z.infer<typeof contactSchema>;
 
 const contactInfo = [
-  { icon: <Mail className="h-5 w-5" />, label: "Email", value: "hello@apexdigital.com", href: "mailto:hello@apexdigital.com" },
-  { icon: <Phone className="h-5 w-5" />, label: "Phone", value: "+1 (234) 567-890", href: "tel:+1234567890" },
-  { icon: <MapPin className="h-5 w-5" />, label: "Office", value: "San Francisco, CA 94105" },
-  { icon: <Clock className="h-5 w-5" />, label: "Hours", value: "Mon-Fri, 9 AM - 6 PM PST" },
+  { icon: <Mail className="h-5 w-5" />, label: "Email", value: "kazimamun716@gmail.com", href: "mailto:kazimamun716@gmail.com" },
+  { icon: <Phone className="h-5 w-5" />, label: "Phone", value: "+8801775299499", href: "tel:+8801775299499" },
+  { icon: <MapPin className="h-5 w-5" />, label: "Office", value: "Narayanganj & Ashuganj, Bangladesh" },
+  { icon: <Clock className="h-5 w-5" />, label: "Hours", value: "Sat-Thu, 9 AM - 6 PM BST (UTC+6)" },
 ];
 
 export default function ContactPage() {
@@ -103,7 +103,7 @@ export default function ContactPage() {
                 <p className="text-sm text-muted-foreground mb-4">
                   Our team is ready to discuss your project and provide a free consultation.
                 </p>
-                <div className="text-2xl font-bold text-primary">+1 (234) 567-890</div>
+                <div className="text-2xl font-bold text-primary">+8801775299499</div>
               </div>
             </div>
 
@@ -151,7 +151,7 @@ export default function ContactPage() {
                   <div className="grid sm:grid-cols-2 gap-4 mb-4">
                     <div>
                       <label className="block text-sm font-medium mb-2">Phone Number</label>
-                      <Input {...register("phone")} placeholder="+1 (234) 567-890" />
+                      <Input {...register("phone")} placeholder="+8801775299499" />
                     </div>
                     <div>
                       <label className="block text-sm font-medium mb-2">Company Name</label>

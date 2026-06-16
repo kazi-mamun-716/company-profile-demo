@@ -4,7 +4,7 @@ import { projects } from "@/src/data/projects";
 import { blogPosts } from "@/src/data/blog";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://apexdigital.com";
+  const baseUrl = "https://kmrdigital.kazimamun.net";
 
   const staticPages = [
     { url: baseUrl, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 1 },
